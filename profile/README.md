@@ -1,20 +1,53 @@
-<img align="right" src="https://avatars.githubusercontent.com/u/370364417?s=400&amp;u=87ac5863cf1f6dbcab273572cd7ec9f7934d6cd9&amp;v=4" width="80" alt="Synerbyte Solutions">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Synerbyte-Solutions/.github/main/profile/synerbyte_logo_negativ.svg">
+    <img src="https://raw.githubusercontent.com/Synerbyte-Solutions/.github/main/profile/synerbyte_logo_color.svg" width="440" alt="Synerbyte Solutions">
+  </picture>
+  <br>
+  <strong>Digital Infrastructure, Technology, Research &amp; Operations</strong>
+</p>
 
-# Synerbyte Solutions
+## IT solutions. Thoughtful system design. Reliable operations.
 
-We build and run software for teams that need to know how their systems work, who can access them, and how to recover when something goes wrong.
+Synerbyte Solutions is a Hungarian technology company. We develop custom software, design and manage IT infrastructure, and advise organisations on information security and regulatory compliance.
 
-Based in Hungary, we work with healthcare providers, laboratories, and small and medium-sized businesses. Our work ranges from keeping laboratory data flowing between systems to replacing manual paperwork with a client portal.
+Our goal is to build secure, efficient systems that are easy to maintain over time. We help organisations simplify business processes, support growth, and adapt to changes in technology and regulation.
 
-## What we do
+## Our expertise
 
-| Area | How we help |
-| --- | --- |
-| **Software development** | We build web applications, client portals, and integrations that connect existing systems. |
-| **IT infrastructure & operations** | We manage servers, networks, and access rights, and plan for backup and recovery. |
-| **Cybersecurity & compliance** | We assess IT risks, document controls, and help teams prepare for audits and NIS2 requirements. |
-| **Automation & AI** | We automate routine administrative tasks and develop AI agents for specific workflows. |
+### Software development and system integration
 
-## Get in touch
+We design and build custom business applications, web platforms, and our own software products. We also develop APIs that connect existing systems.
 
-For project enquiries or software support, email [info@synerbyte.hu](mailto:info@synerbyte.hu) or visit [synerbyte.hu](https://synerbyte.hu/).
+### IT infrastructure and operations
+
+We design, optimise, and manage servers, networks, virtual environments, and enterprise IT systems.
+
+### Information security and compliance
+
+We help organisations manage IT risks, develop policies and documentation, meet NIS2 requirements, and prepare for audits.
+
+### Artificial intelligence and automation
+
+We develop AI applications and agents, automate workflows, and build systems that support decision-making.
+
+### Process management and digitalisation
+
+We review, streamline, and digitalise business and administrative processes, with a focus on organisations in regulated sectors.
+
+## Our software
+
+We use GitHub to manage our applications, technical projects, and developer tools. Here you can explore our public projects, download free applications, and find documentation and software releases.
+
+## Our approach
+
+- Build security and data protection into the design from the start.
+- Make systems easy to understand and keep documentation up to date.
+- Design modular software that teams can maintain over the long term.
+- Follow established technical standards.
+- Let practical needs guide what we develop next.
+
+---
+
+**SYNERBYTE SOLUTIONS Kft.** · Hungary  
+[synerbyte.hu](https://synerbyte.hu/) · [info@synerbyte.hu](mailto:info@synerbyte.hu)
